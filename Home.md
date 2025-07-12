@@ -5,7 +5,7 @@ Install Dev container extension on VCS.
 
 Open the folder with project files where .devcontainer directory exists.
 Watch your VSC in bottom right corner for reopen in container option.
-Docker images will be downloaded and built. A single container will be run for rapid development.
+Docker images will be downloaded and built. 4 containers will be build: devcontainer, backend, frontend, db.
 
 This architecture is for development and should not be used as Production Environment.
 
